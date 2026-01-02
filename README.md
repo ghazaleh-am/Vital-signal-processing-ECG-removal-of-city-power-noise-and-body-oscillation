@@ -1,0 +1,2 @@
+# Vital-signal-processing-ECG-removal-of-city-power-noise-and-body-oscillation
+Design filters to clean up the heart signal. Technical challenges: Notch Filter: Design an IIR filter to remove the 50 Hz frequency. High-pass Filter: Removes very low frequencies, to remove the effects of breathing and body movement. Zero-Phase Filtering: Uses the filtfilt technique to prevent phase shifts (which is vital in medicine).
